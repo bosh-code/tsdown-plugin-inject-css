@@ -67,7 +67,7 @@ export const Greeting = () => <div class="greeting">Hello World</div>;
 Library entrypoint:
 
 ```css
-/* src/index.css */
+/* src/index1.css */
 
 /* Add global styles here */
 
@@ -78,7 +78,7 @@ html {
 
 ```ts
 // src/index.ts
-import './index.css';
+import './index1.css';
 
 export { Greeting } from './greeting'
 ```
@@ -86,7 +86,7 @@ export { Greeting } from './greeting'
 #### Built files:
 
 ```css
-/* dist/index.css */
+/* dist/index1.css */
 html {
   background-color: blue;
 }
@@ -101,7 +101,7 @@ html {
 ```js
 // dist/index.js
 import { jsx as e } from 'preact/jsx-runtime';
-import './index.css'; // Injected by plugin
+import './index1.css'; // Injected by plugin
 
 const t = () => e(`div`, { className: `greeting`, children: `Hello World` });
 export { t as Greeting };

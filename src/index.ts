@@ -227,4 +227,4 @@ const injectCssPlugin = (): Plugin => {
 };
 
 export default injectCssPlugin;
-export { injectCssPlugin };
+export { injectCssPlugin, extractStyleImports };

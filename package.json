@@ -26,7 +26,8 @@
     "rolldown": "^1.0.0-beta.42",
     "safe-publish-latest": "^2.0.0",
     "tsdown": "^0.15.6",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
   },
   "engines": {
     "node": ">=24"
@@ -67,6 +68,8 @@
     "lint": "eslint .",
     "prepublishOnly": "run-s safe-publish-latest build lint",
     "safe-publish-latest": "safe-publish-latest",
+    "test": "vitest",
+    "test:run": "vitest run",
     "typecheck": "tsc --noEmit"
   },
   "type": "module",
